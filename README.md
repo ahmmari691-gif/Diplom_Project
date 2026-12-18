@@ -1,13 +1,7 @@
-Educational project for the course Business Analysis, Astana IT University. Not a real product or service. All data are fictional.
-
 # DELO DOMA
 ### Software Requirements Specification and Working Prototype
-
-**Course:** Business Analysis  
 **University:** Astana IT University  
 **Academic Year:** 2026–2027  
-**Team:** 01  
-**Supervisor:** Nurkhat Ibadildin, Associate Professor
 
 **GitHub Repository:** https://github.com/ahmmari691-gif/Diplom_Project
 
